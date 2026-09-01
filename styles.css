@@ -32,6 +32,8 @@ button, input { font: inherit; }
 .header nav { display: flex; gap: 36px; }
 .header nav a { color: rgba(255,255,255,.72); font-size: 13px; transition: color .25s ease; }
 .header nav a:hover { color: var(--gold-bright); }
+.header-actions { display: flex; align-items: center; gap: 10px; }
+.button-label--short { display: none; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font: 700 16px/1 'Plus Jakarta Sans',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif; letter-spacing: .06em; }
 .brand strong { color: var(--gold); font-weight: 300; }
 .brand img { width: 34px; height: 34px; display: block; object-fit: contain; border-radius: 8px; }
@@ -45,6 +47,8 @@ button, input { font: inherit; }
 .button--outline:hover { color: #fff; border-color: var(--gold); background: var(--gold); }
 .button--gold { color: #fff; background: var(--gold); }
 .button--gold:hover { background: var(--gold-bright); }
+.button--login { color: #fff; border-color: var(--gold); background: var(--gold); }
+.button--login:hover { border-color: var(--gold-bright); background: var(--gold-bright); }
 .button--dark { color: var(--paper); background: var(--ink); }
 
 .hero { position: relative; min-height: 760px; height: 100svh; display: grid; align-items: center; overflow: hidden; }
@@ -211,7 +215,7 @@ h2 { margin-bottom: 0; font-size: clamp(42px,5vw,75px); line-height: 1.06; }
   .operations-visual { width: min(100%,520px); margin: 0 auto; }.operations-content { margin-top: 30px; }.architecture-stack { margin-top: 35px; }
 }
 @media (max-width: 560px) {
-  .header { padding-inline: 18px; }.header .brand { font-size: 13px; }.header .brand img { width: 29px; height: 29px; }.header .button { font-size: 10px; }
+  .header { padding-inline: 18px; }.header .brand { font-size: 13px; }.header .brand img { width: 29px; height: 29px; }.header-actions { gap: 6px; }.header .button { padding-inline: 10px; font-size: 10px; }.button-label--full { display: none; }.button-label--short { display: inline; }
   .hero-content { width: calc(100% - 36px); }.hero-copy { max-width: 95%; }.hero-actions { align-items: flex-start; flex-direction: column; gap: 18px; }
   .effect-control { right: 18px; grid-template-columns: auto 70px 30px; }.effect-control input { width: 70px; }.hero-index { display: none; }.scroll-cue { left: 18px; bottom: 18px; }
   .section { padding-inline: 18px; }.section-number { margin-bottom: 42px; }.flow { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }.flow-line { display: none; }.flow-node { width: 100%; min-height: 90px; aspect-ratio: auto; border-radius: 0; }
