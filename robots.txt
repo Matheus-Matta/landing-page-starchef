@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://matheus-matta.github.io/landing-page-starchef/sitemap.xml

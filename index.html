@@ -3,14 +3,95 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="StarChef: gestão completa para restaurantes, do pedido à cozinha e ao caixa.">
+    <meta name="description" content="StarChef é um sistema de gestão para restaurantes com PDV, KDS, delivery, cardápio digital, estoque, caixa e relatórios em uma única plataforma.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="StarChef">
     <meta name="theme-color" content="#0b0b09">
-    <title>StarChef — Operação inteligente para restaurantes</title>
+    <title>StarChef | Sistema de Gestão para Restaurantes</title>
+    <link rel="canonical" href="https://matheus-matta.github.io/landing-page-starchef/">
     <link rel="icon" href="./logoicon.png" type="image/png">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="StarChef">
+    <meta property="og:title" content="StarChef | Sistema de Gestão para Restaurantes">
+    <meta property="og:description" content="Conecte atendimento, cozinha, delivery, caixa, estoque e gestão em uma única plataforma para restaurantes.">
+    <meta property="og:url" content="https://matheus-matta.github.io/landing-page-starchef/">
+    <meta property="og:image" content="https://matheus-matta.github.io/landing-page-starchef/logo.png">
+    <meta property="og:image:width" content="2172">
+    <meta property="og:image:height" content="724">
+    <meta property="og:image:alt" content="Logotipo StarChef — operação inteligente para restaurantes">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="StarChef | Sistema de Gestão para Restaurantes">
+    <meta name="twitter:description" content="PDV, KDS, delivery, cardápio digital, estoque, caixa e relatórios conectados.">
+    <meta name="twitter:image" content="https://matheus-matta.github.io/landing-page-starchef/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Manrope:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://matheus-matta.github.io/landing-page-starchef/#organization",
+            "name": "StarChef",
+            "url": "https://matheus-matta.github.io/landing-page-starchef/",
+            "logo": "https://matheus-matta.github.io/landing-page-starchef/logoicon.png",
+            "email": "stardev.sistemas@gmail.com",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+55-21-96662-1486",
+              "contactType": "sales",
+              "availableLanguage": ["Portuguese", "Spanish"]
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://matheus-matta.github.io/landing-page-starchef/#software",
+            "name": "StarChef",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web, Windows",
+            "description": "Plataforma de gestão para restaurantes com PDV, KDS, delivery, cardápio digital, estoque, caixa e relatórios.",
+            "url": "https://matheus-matta.github.io/landing-page-starchef/",
+            "publisher": { "@id": "https://matheus-matta.github.io/landing-page-starchef/#organization" },
+            "offers": {
+              "@type": "AggregateOffer",
+              "priceCurrency": "BRL",
+              "lowPrice": "549",
+              "highPrice": "1749",
+              "offerCount": "3"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://matheus-matta.github.io/landing-page-starchef/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "O StarChef funciona para quais tipos de restaurante?",
+                "acceptedAnswer": { "@type": "Answer", "text": "O StarChef atende restaurantes independentes, bares, cafeterias, dark kitchens, redes e franquias, com operação de mesa, comanda, balcão, retirada e delivery." }
+              },
+              {
+                "@type": "Question",
+                "name": "Quais módulos estão disponíveis?",
+                "acceptedAnswer": { "@type": "Answer", "text": "A plataforma reúne Atendimento, PDV e Caixa; Cozinha e KDS; Delivery e Entregas; Storefront e Cardápio Digital; Estoque e Fichas Técnicas; Gestão e Relatórios." }
+              },
+              {
+                "@type": "Question",
+                "name": "Posso usar o StarChef em mais de uma unidade?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Sim. O plano Redes oferece gestão centralizada para múltiplos restaurantes e filiais, com papéis e permissões avançadas." }
+              },
+              {
+                "@type": "Question",
+                "name": "Existe plano mensal e anual?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Sim. Os planos possuem cobrança mensal ou anual. O ciclo anual equivale a dez mensalidades e oferece dois meses de economia." }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
     <script type="importmap">
       {
         "imports": {
@@ -22,6 +103,7 @@
   </head>
   <body>
     <div class="site" id="site">
+      <canvas class="ambient-canvas" id="ambient-canvas" aria-hidden="true"></canvas>
       <div class="cursor-light" aria-hidden="true"></div>
 
       <header class="header">
@@ -110,11 +192,7 @@
               <h2>Uma plataforma.<br><em>Módulos para cada operação.</em></h2>
             </div>
             <div class="modules-intro">
-              <p>Comece pelo essencial e adicione novas frentes conforme sua operação cresce. Todos os módulos compartilham cadastros, pedidos e dados em tempo real.</p>
-              <div class="billing-toggle" role="group" aria-label="Período de cobrança dos módulos">
-                <button class="is-active" type="button" data-billing="monthly" aria-pressed="true">Mensal</button>
-                <button type="button" data-billing="yearly" aria-pressed="false">Anual <small>2 meses grátis</small></button>
-              </div>
+              <p>Conheça as soluções que conectam atendimento, produção, entregas e gestão. Todos os módulos compartilham cadastros, pedidos e dados em tempo real.</p>
             </div>
           </div>
 
@@ -128,8 +206,6 @@
                 <li>Pagamento parcial, descontos e estornos</li>
                 <li>Sangria, suprimento e fechamento de caixa</li>
               </ul>
-              <div class="module-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="149" data-yearly="1.490">149</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="por ponto de venda" data-yearly="equivale a R$ 124,17/mês">por ponto de venda</small></div>
-              <a href="#contato" class="module-link">Adicionar módulo <i data-icon="arrow-right"></i></a>
             </article>
 
             <article class="module-card reveal">
@@ -141,8 +217,6 @@
                 <li>Rodadas de produção por pedido</li>
                 <li>SLA e atualização via WebSocket</li>
               </ul>
-              <div class="module-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="89" data-yearly="890">89</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="por estação" data-yearly="equivale a R$ 74,17/mês">por estação</small></div>
-              <a href="#contato" class="module-link">Adicionar módulo <i data-icon="arrow-right"></i></a>
             </article>
 
             <article class="module-card module-card--accent reveal">
@@ -154,8 +228,6 @@
                 <li>Cadastro de clientes e endereços</li>
                 <li>Entregadores vinculados à operação</li>
               </ul>
-              <div class="module-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="99" data-yearly="990">99</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="por unidade" data-yearly="equivale a R$ 82,50/mês">por unidade</small></div>
-              <a href="#contato" class="module-link">Adicionar módulo <i data-icon="arrow-right"></i></a>
             </article>
 
             <article class="module-card module-card--accent reveal">
@@ -167,8 +239,6 @@
                 <li>Categorias, produtos, preços e descrições</li>
                 <li>Variações e adicionais conectados ao menu</li>
               </ul>
-              <div class="module-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="49" data-yearly="490">49</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="por storefront" data-yearly="equivale a R$ 40,83/mês">por storefront</small></div>
-              <a href="#contato" class="module-link">Adicionar módulo <i data-icon="arrow-right"></i></a>
             </article>
 
             <article class="module-card reveal">
@@ -180,8 +250,6 @@
                 <li>Locais e movimentos de estoque</li>
                 <li>Alertas de estoque na retaguarda</li>
               </ul>
-              <div class="module-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="99" data-yearly="990">99</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="por unidade" data-yearly="equivale a R$ 82,50/mês">por unidade</small></div>
-              <a href="#contato" class="module-link">Adicionar módulo <i data-icon="arrow-right"></i></a>
             </article>
 
             <article class="module-card reveal">
@@ -193,11 +261,8 @@
                 <li>Papéis, permissões e auditoria</li>
                 <li>Visão por restaurante e filial</li>
               </ul>
-              <div class="module-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="129" data-yearly="1.290">129</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="por conta" data-yearly="equivale a R$ 107,50/mês">por conta</small></div>
-              <a href="#contato" class="module-link">Adicionar módulo <i data-icon="arrow-right"></i></a>
             </article>
           </div>
-          <p class="pricing-disclaimer reveal">Valores de lançamento, sem taxa sobre pedidos. Implantação, equipamentos e integrações personalizadas são avaliados conforme a estrutura da operação.</p>
         </section>
 
         <section class="operations section">
@@ -255,12 +320,12 @@
               <div class="plan-card__header"><span>01</span><p>Essencial</p></div>
               <h3>Para começar com controle.</h3>
               <p class="plan-description">O núcleo da operação para restaurantes independentes.</p>
-              <div class="plan-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="199" data-yearly="1.990">199</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="cobrança mensal" data-yearly="equivale a R$ 165,83/mês">cobrança mensal</small></div>
+              <div class="plan-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="549" data-yearly="5.490">549</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="cobrança mensal" data-yearly="equivale a R$ 457,50/mês">cobrança mensal</small></div>
+              <p class="plan-modules-label">Módulos inclusos</p>
               <ul>
-                <li><i data-icon="check"></i> PDV e gestão de pedidos</li>
-                <li><i data-icon="check"></i> Cardápio e adicionais</li>
-                <li><i data-icon="check"></i> Mesas, comandas e caixa</li>
-                <li><i data-icon="check"></i> Relatórios essenciais</li>
+                <li><i data-icon="check"></i> Atendimento, PDV &amp; Caixa</li>
+                <li><i data-icon="check"></i> Gestão &amp; Relatórios essenciais</li>
+                <li><i data-icon="check"></i> Cardápio, produtos e adicionais</li>
               </ul>
               <div class="plan-card__footer"><strong>1 unidade · 3 usuários</strong><a class="button button--outline" href="#contato">Quero conhecer</a></div>
             </article>
@@ -270,13 +335,14 @@
               <div class="plan-card__header"><span>02</span><p>Profissional</p></div>
               <h3>Para operar em alta performance.</h3>
               <p class="plan-description">Mais automação, visão gerencial e velocidade para a equipe.</p>
-              <div class="plan-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="349" data-yearly="3.490">349</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="cobrança mensal" data-yearly="equivale a R$ 290,83/mês">cobrança mensal</small></div>
+              <div class="plan-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="999" data-yearly="9.990">999</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="cobrança mensal" data-yearly="equivale a R$ 832,50/mês">cobrança mensal</small></div>
+              <p class="plan-modules-label">Módulos inclusos</p>
               <ul>
-                <li><i data-icon="check"></i> Tudo do plano Essencial</li>
-                <li><i data-icon="check"></i> KDS em tempo real</li>
-                <li><i data-icon="check"></i> Estoque e fichas técnicas</li>
-                <li><i data-icon="check"></i> Delivery e cardápio digital</li>
-                <li><i data-icon="check"></i> Relatórios e auditoria</li>
+                <li><i data-icon="check"></i> Tudo do Essencial</li>
+                <li><i data-icon="check"></i> Cozinha &amp; KDS</li>
+                <li><i data-icon="check"></i> Delivery &amp; Entregas</li>
+                <li><i data-icon="check"></i> Storefront &amp; Cardápio Digital</li>
+                <li><i data-icon="check"></i> Estoque &amp; Fichas Técnicas</li>
               </ul>
               <div class="plan-card__footer"><strong>1 unidade · 10 usuários</strong><a class="button button--gold" href="#contato">Falar com especialista</a></div>
             </article>
@@ -285,10 +351,11 @@
               <div class="plan-card__header"><span>03</span><p>Redes</p></div>
               <h3>Para crescer sem perder o padrão.</h3>
               <p class="plan-description">Gestão centralizada para redes, franquias e múltiplas filiais.</p>
-              <div class="plan-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="699" data-yearly="6.990">699</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="cobrança mensal" data-yearly="equivale a R$ 582,50/mês">cobrança mensal</small></div>
+              <div class="plan-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="1.749" data-yearly="17.490">1.749</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="cobrança mensal" data-yearly="equivale a R$ 1.457,50/mês">cobrança mensal</small></div>
+              <p class="plan-modules-label">Módulos inclusos</p>
               <ul>
-                <li><i data-icon="check"></i> Tudo do plano Profissional</li>
-                <li><i data-icon="check"></i> Múltiplas lojas e filiais</li>
+                <li><i data-icon="check"></i> Todos os módulos do Profissional</li>
+                <li><i data-icon="check"></i> Gestão multiunidade centralizada</li>
                 <li><i data-icon="check"></i> Papéis e permissões avançadas</li>
                 <li><i data-icon="check"></i> Integrações personalizadas</li>
               </ul>
@@ -297,11 +364,40 @@
           </div>
         </section>
 
+        <section class="faq section" id="faq">
+          <div class="faq-heading reveal">
+            <div>
+              <div class="section-number">06 — Perguntas frequentes</div>
+              <p class="eyebrow"><span></span> Tudo mais claro</p>
+              <h2>Antes de começar,<br><em>tire suas dúvidas.</em></h2>
+            </div>
+            <p>Respostas rápidas sobre implantação, módulos, planos e expansão da sua operação com o StarChef.</p>
+          </div>
+          <div class="faq-list reveal">
+            <details>
+              <summary>O StarChef funciona para quais tipos de restaurante?<i data-icon="plus"></i></summary>
+              <p>Restaurantes independentes, bares, cafeterias, dark kitchens, redes e franquias. A operação contempla mesa, comanda, balcão, retirada e delivery.</p>
+            </details>
+            <details>
+              <summary>Quais módulos estão disponíveis?<i data-icon="plus"></i></summary>
+              <p>Atendimento, PDV &amp; Caixa; Cozinha &amp; KDS; Delivery &amp; Entregas; Storefront &amp; Cardápio Digital; Estoque &amp; Fichas Técnicas; Gestão &amp; Relatórios.</p>
+            </details>
+            <details>
+              <summary>Posso usar o StarChef em mais de uma unidade?<i data-icon="plus"></i></summary>
+              <p>Sim. O plano Redes centraliza restaurantes e filiais, mantendo dados, usuários, papéis e permissões organizados por unidade.</p>
+            </details>
+            <details>
+              <summary>Existe plano mensal e anual?<i data-icon="plus"></i></summary>
+              <p>Sim. Você pode alternar os valores na seção de planos. O ciclo anual equivale a dez mensalidades, gerando dois meses de economia.</p>
+            </details>
+          </div>
+        </section>
+
         <section class="cta section" id="contato">
           <div class="cta-noise" aria-hidden="true"></div>
           <div class="contact-layout">
             <div class="contact-copy reveal">
-              <div class="section-number">06 — Contato</div>
+              <div class="section-number">07 — Contato</div>
               <span class="brand brand--compact"><img src="./logoicon.png" alt="" width="46" height="46"><span>STAR<strong>CHEF</strong></span></span>
               <p class="eyebrow"><span></span> Vamos conversar</p>
               <h2>Seu restaurante merece<br><em>trabalhar em sintonia.</em></h2>

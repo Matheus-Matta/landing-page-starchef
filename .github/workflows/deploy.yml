@@ -32,7 +32,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p _site
-          cp index.html styles.css logoicon.png _site/
+          cp index.html styles.css logo.png logoicon.png robots.txt sitemap.xml _site/
           cp -R js public vendor _site/
           touch _site/.nojekyll
 
