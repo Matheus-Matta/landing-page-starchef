@@ -15,7 +15,9 @@ const iconPaths = {
   'wifi': '<path d="M5 12.6a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 20h.01M2 9a15 15 0 0 1 20 0"/>',
   'check': '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
   'cloud': '<path d="M17.5 19H6a4 4 0 0 1-.5-8 7 7 0 0 1 13.7-2A5 5 0 0 1 17.5 19Z"/><path d="M12 12v7M9 15l3-3 3 3"/>',
-  'sparkles': '<path d="m12 3-1.5 4.5L6 9l4.5 1.5L12 15l1.5-4.5L18 9l-4.5-1.5L12 3ZM5 16l-.7 2.3L2 19l2.3.7L5 22l.7-2.3L8 19l-2.3-.7L5 16ZM19 14l-.6 1.7-1.7.6 1.7.6.6 1.7.6-1.7 1.7-.6-1.7-.6L19 14Z"/>'
+  'sparkles': '<path d="m12 3-1.5 4.5L6 9l4.5 1.5L12 15l1.5-4.5L18 9l-4.5-1.5L12 3ZM5 16l-.7 2.3L2 19l2.3.7L5 22l.7-2.3L8 19l-2.3-.7L5 16ZM19 14l-.6 1.7-1.7.6 1.7.6.6 1.7.6-1.7 1.7-.6-1.7-.6L19 14Z"/>',
+  'truck': '<path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M3 13h11M16 10v3h5"/>',
+  'store': '<path d="M4 10v10h16V10M3 4h18l-1 6a3 3 0 0 1-5 1 3 3 0 0 1-6 0 3 3 0 0 1-5-1L3 4Z"/><path d="M8 20v-5h8v5"/>'
 }
 
 document.querySelectorAll('[data-icon]').forEach((icon) => {
@@ -37,6 +39,22 @@ document.querySelector('#site').addEventListener('pointermove', (event) => {
 })
 
 document.querySelector('#current-year').textContent = new Date().getFullYear()
+
+const setBillingCycle = (cycle) => {
+  document.querySelectorAll('[data-monthly][data-yearly]').forEach((item) => {
+    item.textContent = item.dataset[cycle]
+  })
+
+  document.querySelectorAll('[data-billing]').forEach((button) => {
+    const isActive = button.dataset.billing === cycle
+    button.classList.toggle('is-active', isActive)
+    button.setAttribute('aria-pressed', String(isActive))
+  })
+}
+
+document.querySelectorAll('[data-billing]').forEach((button) => {
+  button.addEventListener('click', () => setBillingCycle(button.dataset.billing))
+})
 
 document.querySelector('#contact-form').addEventListener('submit', (event) => {
   event.preventDefault()

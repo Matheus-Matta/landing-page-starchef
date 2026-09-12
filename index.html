@@ -31,7 +31,7 @@
         </a>
         <nav aria-label="Navegação principal">
           <a href="#plataforma">Plataforma</a>
-          <a href="#recursos">Recursos</a>
+          <a href="#modulos">Módulos</a>
           <a href="#arquitetura">Tecnologia</a>
           <a href="#planos">Planos</a>
         </nav>
@@ -84,6 +84,7 @@
           <div class="flow reveal" aria-label="Fluxo da operação StarChef">
             <div class="flow-node"><i data-icon="monitor-smartphone"></i><span>Pedido</span></div><div class="flow-line"><span></span></div>
             <div class="flow-node"><i data-icon="chef-hat"></i><span>Cozinha</span></div><div class="flow-line"><span></span></div>
+            <div class="flow-node"><i data-icon="truck"></i><span>Entrega</span></div><div class="flow-line"><span></span></div>
             <div class="flow-node"><i data-icon="credit-card"></i><span>Caixa</span></div><div class="flow-line"><span></span></div>
             <div class="flow-node"><i data-icon="bar-chart"></i><span>Gestão</span></div>
           </div>
@@ -101,6 +102,104 @@
           </div>
         </section>
 
+        <section class="modules section" id="modulos">
+          <div class="modules-heading reveal">
+            <div>
+              <div class="section-number">03 — Módulos</div>
+              <p class="eyebrow"><span></span> Escolha o que faz sentido</p>
+              <h2>Uma plataforma.<br><em>Módulos para cada operação.</em></h2>
+            </div>
+            <div class="modules-intro">
+              <p>Comece pelo essencial e adicione novas frentes conforme sua operação cresce. Todos os módulos compartilham cadastros, pedidos e dados em tempo real.</p>
+              <div class="billing-toggle" role="group" aria-label="Período de cobrança dos módulos">
+                <button class="is-active" type="button" data-billing="monthly" aria-pressed="true">Mensal</button>
+                <button type="button" data-billing="yearly" aria-pressed="false">Anual <small>2 meses grátis</small></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="module-grid">
+            <article class="module-card reveal">
+              <div class="module-card__top"><span>01 / OPERAÇÃO</span><i data-icon="monitor-smartphone"></i></div>
+              <h3>Atendimento, PDV &amp; Caixa</h3>
+              <p>Venda no balcão, mesa, comanda, retirada ou delivery sem quebrar o ritmo do atendimento.</p>
+              <ul>
+                <li>Mesas e comandas com QR ou código de barras</li>
+                <li>Pagamento parcial, descontos e estornos</li>
+                <li>Sangria, suprimento e fechamento de caixa</li>
+              </ul>
+              <div class="module-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="149" data-yearly="1.490">149</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="por ponto de venda" data-yearly="equivale a R$ 124,17/mês">por ponto de venda</small></div>
+              <a href="#contato" class="module-link">Adicionar módulo <i data-icon="arrow-right"></i></a>
+            </article>
+
+            <article class="module-card reveal">
+              <div class="module-card__top"><span>02 / PRODUÇÃO</span><i data-icon="cooking-pot"></i></div>
+              <h3>Cozinha &amp; KDS</h3>
+              <p>Organize a produção por praça e acompanhe cada item do pedido em tempo real.</p>
+              <ul>
+                <li>Estações e colunas configuráveis</li>
+                <li>Rodadas de produção por pedido</li>
+                <li>SLA e atualização via WebSocket</li>
+              </ul>
+              <div class="module-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="89" data-yearly="890">89</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="por estação" data-yearly="equivale a R$ 74,17/mês">por estação</small></div>
+              <a href="#contato" class="module-link">Adicionar módulo <i data-icon="arrow-right"></i></a>
+            </article>
+
+            <article class="module-card module-card--accent reveal">
+              <div class="module-card__top"><span>03 / LOGÍSTICA</span><i data-icon="truck"></i></div>
+              <h3>Delivery &amp; Entregas</h3>
+              <p>Centralize pedidos de entrega, regiões atendidas e responsáveis pela rota em uma mesma visão.</p>
+              <ul>
+                <li>Zonas com taxa e prazo configuráveis</li>
+                <li>Cadastro de clientes e endereços</li>
+                <li>Entregadores vinculados à operação</li>
+              </ul>
+              <div class="module-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="99" data-yearly="990">99</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="por unidade" data-yearly="equivale a R$ 82,50/mês">por unidade</small></div>
+              <a href="#contato" class="module-link">Adicionar módulo <i data-icon="arrow-right"></i></a>
+            </article>
+
+            <article class="module-card module-card--accent reveal">
+              <div class="module-card__top"><span>04 / STOREFRONT</span><i data-icon="store"></i></div>
+              <h3>Cardápio Digital</h3>
+              <p>Transforme seu cardápio em uma vitrine pública, pronta para ser acessada no celular por link ou QR Code.</p>
+              <ul>
+                <li>Página pública exclusiva por restaurante</li>
+                <li>Categorias, produtos, preços e descrições</li>
+                <li>Variações e adicionais conectados ao menu</li>
+              </ul>
+              <div class="module-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="49" data-yearly="490">49</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="por storefront" data-yearly="equivale a R$ 40,83/mês">por storefront</small></div>
+              <a href="#contato" class="module-link">Adicionar módulo <i data-icon="arrow-right"></i></a>
+            </article>
+
+            <article class="module-card reveal">
+              <div class="module-card__top"><span>05 / INSUMOS</span><i data-icon="boxes"></i></div>
+              <h3>Estoque &amp; Fichas Técnicas</h3>
+              <p>Conecte produtos, ingredientes e receitas para enxergar melhor o que sustenta cada venda.</p>
+              <ul>
+                <li>Ingredientes, receitas e itens de receita</li>
+                <li>Locais e movimentos de estoque</li>
+                <li>Alertas de estoque na retaguarda</li>
+              </ul>
+              <div class="module-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="99" data-yearly="990">99</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="por unidade" data-yearly="equivale a R$ 82,50/mês">por unidade</small></div>
+              <a href="#contato" class="module-link">Adicionar módulo <i data-icon="arrow-right"></i></a>
+            </article>
+
+            <article class="module-card reveal">
+              <div class="module-card__top"><span>06 / GESTÃO</span><i data-icon="bar-chart"></i></div>
+              <h3>Gestão &amp; Relatórios</h3>
+              <p>Transforme o movimento da operação em indicadores claros para decidir com segurança.</p>
+              <ul>
+                <li>Dashboard e relatório de vendas</li>
+                <li>Papéis, permissões e auditoria</li>
+                <li>Visão por restaurante e filial</li>
+              </ul>
+              <div class="module-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="129" data-yearly="1.290">129</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="por conta" data-yearly="equivale a R$ 107,50/mês">por conta</small></div>
+              <a href="#contato" class="module-link">Adicionar módulo <i data-icon="arrow-right"></i></a>
+            </article>
+          </div>
+          <p class="pricing-disclaimer reveal">Valores de lançamento, sem taxa sobre pedidos. Implantação, equipamentos e integrações personalizadas são avaliados conforme a estrutura da operação.</p>
+        </section>
+
         <section class="operations section">
           <div class="operations-visual reveal">
             <div class="orbit orbit--one"></div><div class="orbit orbit--two"></div>
@@ -116,13 +215,15 @@
               <div><i data-icon="boxes"></i><span>Estoque e integrações</span><i data-icon="check"></i></div>
               <div><i data-icon="shield"></i><span>Papéis e permissões</span><i data-icon="check"></i></div>
               <div><i data-icon="wifi"></i><span>Notificações em tempo real</span><i data-icon="check"></i></div>
+              <div><i data-icon="truck"></i><span>Delivery, zonas e entregadores</span><i data-icon="check"></i></div>
+              <div><i data-icon="store"></i><span>Storefront e cardápio digital</span><i data-icon="check"></i></div>
             </div>
           </div>
         </section>
 
         <section class="architecture section" id="arquitetura">
           <div class="architecture-copy reveal">
-            <div class="section-number">03 — Tecnologia sólida</div><p class="eyebrow"><span></span> Pronto para crescer</p>
+            <div class="section-number">04 — Tecnologia sólida</div><p class="eyebrow"><span></span> Pronto para crescer</p>
             <h2>Uma base robusta.<br><em>Uma experiência simples.</em></h2>
             <p>API segura, atualizações em tempo real e uma arquitetura multi-tenant preparada para acompanhar novas lojas, equipes e desafios.</p>
           </div>
@@ -136,11 +237,17 @@
         <section class="plans section" id="planos">
           <div class="plans-heading reveal">
             <div>
-              <div class="section-number">04 — Planos</div>
+              <div class="section-number">05 — Planos</div>
               <p class="eyebrow"><span></span> Cresce com a sua operação</p>
               <h2>Um plano para cada<br><em>momento do negócio.</em></h2>
             </div>
-            <p>Escolha a estrutura ideal para sua operação. A configuração final é personalizada conforme o número de lojas, usuários e módulos.</p>
+            <div class="plans-side">
+              <p>Planos completos com preço mensal ou anual. No ciclo anual, você recebe dois meses de economia.</p>
+              <div class="billing-toggle" role="group" aria-label="Período de cobrança dos planos">
+                <button class="is-active" type="button" data-billing="monthly" aria-pressed="true">Mensal</button>
+                <button type="button" data-billing="yearly" aria-pressed="false">Anual <small>2 meses grátis</small></button>
+              </div>
+            </div>
           </div>
 
           <div class="plan-grid">
@@ -148,13 +255,14 @@
               <div class="plan-card__header"><span>01</span><p>Essencial</p></div>
               <h3>Para começar com controle.</h3>
               <p class="plan-description">O núcleo da operação para restaurantes independentes.</p>
+              <div class="plan-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="199" data-yearly="1.990">199</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="cobrança mensal" data-yearly="equivale a R$ 165,83/mês">cobrança mensal</small></div>
               <ul>
                 <li><i data-icon="check"></i> PDV e gestão de pedidos</li>
                 <li><i data-icon="check"></i> Cardápio e adicionais</li>
                 <li><i data-icon="check"></i> Mesas, comandas e caixa</li>
                 <li><i data-icon="check"></i> Relatórios essenciais</li>
               </ul>
-              <div class="plan-card__footer"><strong>Sob consulta</strong><a class="button button--outline" href="#contato">Quero conhecer</a></div>
+              <div class="plan-card__footer"><strong>1 unidade · 3 usuários</strong><a class="button button--outline" href="#contato">Quero conhecer</a></div>
             </article>
 
             <article class="plan-card plan-card--featured reveal">
@@ -162,26 +270,29 @@
               <div class="plan-card__header"><span>02</span><p>Profissional</p></div>
               <h3>Para operar em alta performance.</h3>
               <p class="plan-description">Mais automação, visão gerencial e velocidade para a equipe.</p>
+              <div class="plan-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="349" data-yearly="3.490">349</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="cobrança mensal" data-yearly="equivale a R$ 290,83/mês">cobrança mensal</small></div>
               <ul>
                 <li><i data-icon="check"></i> Tudo do plano Essencial</li>
                 <li><i data-icon="check"></i> KDS em tempo real</li>
                 <li><i data-icon="check"></i> Estoque e fichas técnicas</li>
+                <li><i data-icon="check"></i> Delivery e cardápio digital</li>
                 <li><i data-icon="check"></i> Relatórios e auditoria</li>
               </ul>
-              <div class="plan-card__footer"><strong>Sob consulta</strong><a class="button button--gold" href="#contato">Falar com especialista</a></div>
+              <div class="plan-card__footer"><strong>1 unidade · 10 usuários</strong><a class="button button--gold" href="#contato">Falar com especialista</a></div>
             </article>
 
             <article class="plan-card reveal">
               <div class="plan-card__header"><span>03</span><p>Redes</p></div>
               <h3>Para crescer sem perder o padrão.</h3>
               <p class="plan-description">Gestão centralizada para redes, franquias e múltiplas filiais.</p>
+              <div class="plan-price"><span>A partir de</span><strong><small>R$</small> <span data-monthly="699" data-yearly="6.990">699</span></strong><span data-monthly="/mês" data-yearly="/ano">/mês</span><small data-monthly="cobrança mensal" data-yearly="equivale a R$ 582,50/mês">cobrança mensal</small></div>
               <ul>
                 <li><i data-icon="check"></i> Tudo do plano Profissional</li>
                 <li><i data-icon="check"></i> Múltiplas lojas e filiais</li>
                 <li><i data-icon="check"></i> Papéis e permissões avançadas</li>
                 <li><i data-icon="check"></i> Integrações personalizadas</li>
               </ul>
-              <div class="plan-card__footer"><strong>Sob consulta</strong><a class="button button--outline" href="#contato">Montar meu plano</a></div>
+              <div class="plan-card__footer"><strong>Até 3 unidades · 30 usuários</strong><a class="button button--outline" href="#contato">Montar meu plano</a></div>
             </article>
           </div>
         </section>
@@ -190,7 +301,7 @@
           <div class="cta-noise" aria-hidden="true"></div>
           <div class="contact-layout">
             <div class="contact-copy reveal">
-              <div class="section-number">05 — Contato</div>
+              <div class="section-number">06 — Contato</div>
               <span class="brand brand--compact"><img src="./logoicon.png" alt="" width="46" height="46"><span>STAR<strong>CHEF</strong></span></span>
               <p class="eyebrow"><span></span> Vamos conversar</p>
               <h2>Seu restaurante merece<br><em>trabalhar em sintonia.</em></h2>
